@@ -1,0 +1,2 @@
+Hello Bob,
+This is Alice's secret file. Replace this with your own message.
